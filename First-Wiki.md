@@ -15,3 +15,6 @@ A data control language (DCL) is a syntax similar to a computer programming lang
 
 
 * 4P to software(process, people, project, product).
+
+
+
